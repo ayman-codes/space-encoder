@@ -74,6 +74,14 @@ validation baseline.
 
 ---
 
+## Results at a glance
+
+- **Multi-seed ablation:** 26 full-budget training runs (12 seeds per arm) with evidence bundle and per-class analysis — [`reports/ablation/evidence/`](reports/ablation/evidence/)
+- **SSIM boundary benchmark:** reconstruction-vs-classification trade-off quantified — [`reports/ssim-boundary/`](reports/ssim-boundary/)
+- **ASVD compression:** energy-0.90 compression benchmark — [`reports/compression/benchmark.json`](reports/compression/benchmark.json)
+- **Drift telemetry:** MMD baselines and reference statistics — [`reports/telemetry/`](reports/telemetry/)
+- **Curated dataset:** `eurosat-rgb-v1.0.0` (27,000 patches; 18,900 / 4,050 / 4,050 train/val/test) — [`data/manifests/eurosat-rgb-v1.0.0`](data/manifests/eurosat-rgb-v1.0.0), contract in [`data/contracts/eurosat-rgb.contract.yaml`](data/contracts/eurosat-rgb.contract.yaml)
+
 ## Repository Structure and Data Flow
 
 ```
